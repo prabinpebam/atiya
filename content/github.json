@@ -1,13 +1,8 @@
 {
   "login": "prabinpebam",
-  "fetchedAt": "2026-12-14T08:05:06.083Z",
-  "through": "2026-12-14",
+  "fetchedAt": "2026-12-15T14:16:04.658Z",
+  "through": "2026-12-15",
   "days": [
-    {
-      "date": "2025-12-15",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-16",
       "count": 112,
@@ -1825,8 +1820,13 @@
     },
     {
       "date": "2026-12-14",
-      "count": 0,
-      "level": 0
+      "count": 21,
+      "level": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 14,
+      "level": 1
     }
   ]
 }
